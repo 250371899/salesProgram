@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.MainController">
+   <bottom>
+      <Pane fx:id="bottomView" prefHeight="30.0" BorderPane.alignment="CENTER" />
+   </bottom>
+   <left>
+      <AnchorPane fx:id="leftView" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </left>
+   <center>
+      <AnchorPane fx:id="centreView" BorderPane.alignment="CENTER" />
+   </center>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+   <top>
+      <BorderPane prefHeight="30.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <right>
+            <ImageView fx:id="menuButton" fitHeight="25.0" fitWidth="25.0" onMouseClicked="#showMenu" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER">
+               <image>
+                  <Image url="@../../../resources/icons/menu.png" />
+               </image>
+               <BorderPane.margin>
+                  <Insets right="15.0" top="15.0" />
+               </BorderPane.margin>
+            </ImageView>
+         </right>
+      </BorderPane>
+   </top>
+</BorderPane>

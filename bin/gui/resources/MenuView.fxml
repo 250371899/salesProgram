@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox fx:id="menuVBox" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="200.0" style="-fx-background-color: #856a9a;" stylesheets="@../gui.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gui.MenuController">
+   <children>
+      <AnchorPane prefHeight="180.0" prefWidth="201.0" style="-fx-background-color: #856a9a;">
+         <children>
+            <Group layoutX="10.0" layoutY="6.0">
+               <children>
+                  <Circle fx:id="circleIcon" fill="#7d8ebae5" layoutX="92.0" layoutY="67.0" radius="50.0" stroke="#96629cf7" strokeType="INSIDE" />
+                  <ImageView fx:id="storeIcon" fitHeight="70.0" fitWidth="70.0" layoutX="58.0" layoutY="32.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../resources/icons/store.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Group>
+            <Text fx:id="businessNameText" fill="#f5f2f2" layoutX="46.0" layoutY="150.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Business name" AnchorPane.topAnchor="133.9650001525879">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <Line endX="37.0" layoutX="137.0" layoutY="166.0" startX="-114.0" stroke="WHITE" />
+         
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="clientsButton" onMouseClicked="#customersButtonClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="clientText" fill="WHITE" layoutX="93.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customers" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="clientIcon" fitHeight="45.0" fitWidth="45.0" layoutX="25.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/clients.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="transactionsButton" onMouseClicked="#transactionsButtonClick" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="transactionText" fill="WHITE" layoutX="93.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transactions" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="transactionIcon" fitHeight="45.0" fitWidth="45.0" layoutX="25.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/pointofsale.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="salesButton" onMouseClicked="#salesButtonClick" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;" VBox.vgrow="NEVER">
+         <children>
+            <Text fx:id="salesText" fill="WHITE" layoutX="93.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sales" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="salesIcon" fitHeight="45.0" fitWidth="45.0" layoutX="25.0" layoutY="7.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/sales.png" />
+               </image>
+            </ImageView>
+         </children>
+         <VBox.margin>
+            <Insets left="0" />
+         </VBox.margin>
+      </AnchorPane>
+      <AnchorPane fx:id="newSaleProductsButton" onMouseClicked="#newSaleOfProductsClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="newSalesProductsIcon" fill="WHITE" layoutX="94.0" layoutY="25.0" onMouseClicked="#newSaleOfProductsClicked" strokeType="OUTSIDE" strokeWidth="0.0" text="New sale of products" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="newSalesIcon" fitHeight="45.0" fitWidth="45.0" layoutX="23.0" layoutY="7.0" onMouseClicked="#newSaleOfProductsClicked" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/addSales.png" />
+               </image>
+            </ImageView>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+      </AnchorPane>
+      <AnchorPane fx:id="newSaleServicesButton" onMouseClicked="#newSaleOfServicesClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="newSalesServicesIcon" fill="WHITE" layoutX="93.0" layoutY="25.0" onMouseClicked="#newSaleOfServicesClicked" strokeType="OUTSIDE" strokeWidth="0.0" text="New sale of services" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fitHeight="45.0" fitWidth="45.0" layoutX="24.0" layoutY="8.0" onMouseClicked="#newSaleOfServicesClicked" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/addServices.png" />
+               </image>
+            </ImageView>
+         </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
+      </AnchorPane>
+      <AnchorPane fx:id="newPurchasesButton" onMouseClicked="#purchasesButtonClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="newPurchasesText" fill="WHITE" layoutX="93.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Purchases" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="newPurchasesIcon" fitHeight="45.0" fitWidth="45.0" layoutX="25.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/shoppingBag.png" />
+               </image>
+            </ImageView>
+         </children>
+         <VBox.margin>
+            <Insets left="0" />
+         </VBox.margin>
+      </AnchorPane>
+      <AnchorPane fx:id="newPurchaseOfProductsButton" onMouseClicked="#newPurchaseOfProductsClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="newPurchaseOfProductsText" fill="WHITE" layoutX="94.0" layoutY="25.0" onMouseClicked="#newPurchaseOfProductsClicked" strokeType="OUTSIDE" strokeWidth="0.0" text="New purchase of products" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="newPurchasesOfProductsIcon" fitHeight="45.0" fitWidth="45.0" layoutX="23.0" layoutY="18.0" onMouseClicked="#newPurchaseOfProductsClicked" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/addSales.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="newPurchaseOfServicesButton" onMouseClicked="#newPurchaseOfServicesClicked" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="newPurchasesServicesText" fill="WHITE" layoutX="93.0" layoutY="25.0" onMouseClicked="#newPurchaseOfServicesClicked" strokeType="OUTSIDE" strokeWidth="0.0" text="New purchase of services" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="newPurchasesOfServicesIcon" fitHeight="45.0" fitWidth="45.0" layoutX="24.0" layoutY="8.0" onMouseClicked="#newPurchaseOfServicesClicked" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/addServices.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="newRefundsButton" onMouseClicked="#refund" prefHeight="60.0" prefWidth="200.0" style="-fx-background-color: #543e66; -fx-border-color: #baadc5;">
+         <children>
+            <Text fx:id="refundsText" fill="WHITE" layoutX="93.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Refunds" wrappingWidth="92.07901000976562">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <ImageView fx:id="refundsIcon" fitHeight="45.0" fitWidth="45.0" layoutX="25.0" layoutY="8.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../resources/icons/refunds.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <AnchorPane prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #856a9a;">
+         <children>
+            <ImageView fx:id="settingsIcon" fitHeight="20.0" fitWidth="20.0" layoutX="176.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="4.0" AnchorPane.topAnchor="15.0">
+               <image>
+                  <Image url="@../../../resources/icons/settings.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="exitIcon" fitHeight="20.0" fitWidth="25.0" layoutX="156.0" layoutY="15.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="24.0">
+               <image>
+                  <Image url="@../../../resources/icons/exit.png" />
+               </image>
+            </ImageView>
+         </children></AnchorPane>
+   </children>
+</VBox>
